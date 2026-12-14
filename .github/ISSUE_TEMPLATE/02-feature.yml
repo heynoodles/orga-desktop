@@ -1,0 +1,27 @@
+name: "功能建议 · Feature request"
+description: "说说你需要完成的事 · Describe the task you want to accomplish."
+title: "[Feature] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **这里的内容会公开。** 请先搜索已有问题，仅提交脱敏示例，移除个人路径、密钥和真实工作笔记。
+        **This is public.** Search existing issues first. Remove private paths, secrets and personal notes.
+  - type: textarea
+    id: goal
+    attributes:
+      label: "你在什么情况下想做什么？ · What were you trying to do?"
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: "现在怎么处理？ · How do you handle it today?"
+    validations:
+      required: false
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "希望 Orga 有什么变化？ · What would help?"
+    validations:
+      required: true

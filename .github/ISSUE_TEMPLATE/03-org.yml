@@ -1,0 +1,41 @@
+name: "Org 文件兼容性 · Org compatibility"
+description: "报告读取、保存或日程差异 · Report file or Agenda differences."
+title: "[Org] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **这里的内容会公开。** 请先搜索已有问题，仅提交脱敏示例，移除个人路径、密钥和真实工作笔记。
+        **This is public.** Search existing issues first. Remove private paths, secrets and personal notes.
+  - type: input
+    id: environment
+    attributes:
+      label: "Orga、Windows 及相关 Emacs / Org 版本 · Relevant versions"
+    validations:
+      required: true
+  - type: textarea
+    id: before
+    attributes:
+      label: "操作前的最小脱敏示例 · Minimal sanitized Org input"
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "执行了哪些操作？ · Steps to reproduce"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "预期文件内容或日程结果 · Expected file or Agenda result"
+    validations:
+      required: true
+  - type: textarea
+    id: after
+    attributes:
+      label: "实际结果或脱敏 diff · Observed result or sanitized diff"
+      render: text
+    validations:
+      required: true

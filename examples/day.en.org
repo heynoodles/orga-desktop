@@ -1,0 +1,20 @@
+#+TITLE: A developer's day
+#+FILETAGS: :try-org:
+
+* TODO Add a regression test for order exports
+A single-day export misses the last order. Try one placed at 23:59.
+Check which time zone the shop uses before the afternoon review.
+- [ ] Prepare an order placed just before midnight
+- [ ] Run the export test
+- [ ] Record the result in the pull request
+
+* WAITING Confirm the empty-state copy with Design
+Bring two alternatives to stand-up if there is no reply tomorrow.
+
+* TODO Pick up my glasses on the way home
+The pickup code is in my messages. Bring the old frames too.
+
+* End-of-day review
+What moved forward?
+What am I waiting for?
+What will I do first tomorrow?

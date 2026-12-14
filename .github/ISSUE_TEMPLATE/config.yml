@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 使用指南 · Quick start
+    url: https://github.com/heynoodles/orga-desktop/blob/main/docs/start.md
+    about: 从笔记到日程 · Try a note and follow it from Agenda.
+  - name: Org 文件兼容性 · File compatibility
+    url: https://github.com/heynoodles/orga-desktop/blob/main/docs/compatibility.md
+    about: 保存前后的检查方法 · Compare files before and after editing.

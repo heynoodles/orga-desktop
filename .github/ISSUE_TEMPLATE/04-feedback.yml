@@ -1,0 +1,27 @@
+name: "使用反馈 · User feedback"
+description: "分享你的工作流和体验 · Share how Orga fits your day."
+title: "[Feedback] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **这里的内容会公开。** 请先搜索已有问题，仅提交脱敏示例，移除个人路径、密钥和真实工作笔记。
+        **This is public.** Search existing issues first. Remove private paths, secrets and personal notes.
+  - type: input
+    id: background
+    attributes:
+      label: "你平时在哪儿用 Org？ · How do you use Org today?"
+    validations:
+      required: false
+  - type: textarea
+    id: experience
+    attributes:
+      label: "最近用 Orga 做了什么？哪里顺手或卡住了？ · What worked or got in your way?"
+    validations:
+      required: true
+  - type: textarea
+    id: next
+    attributes:
+      label: "下次还会在哪种场景打开它？ · When would you reach for it again?"
+    validations:
+      required: false

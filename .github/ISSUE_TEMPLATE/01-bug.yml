@@ -1,0 +1,33 @@
+name: "故障报告 · Bug report"
+description: "报告异常或操作失败 · Report a crash or broken behavior."
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **这里的内容会公开。** 请先搜索已有问题，仅提交脱敏示例，移除个人路径、密钥和真实工作笔记。
+        **This is public.** Search existing issues first. Remove private paths, secrets and personal notes.
+  - type: input
+    id: environment
+    attributes:
+      label: "Orga 版本和 Windows 版本 · Orga and Windows versions"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "如何重现？ · Steps to reproduce"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "预期结果 · Expected behavior"
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: "实际结果和错误提示 · Actual behavior and error message"
+    validations:
+      required: true
