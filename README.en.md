@@ -9,7 +9,7 @@ The first public Windows installer is in preparation.
 
 ## Why I built Orga
 
-I've used Org mode in Emacs for over a decade. Years of taking notes and planning my day gave me a few very specific wishes. I wanted to paste a screenshot right next to a bug report and start a Pomodoro from the very TODO I was about to work on.
+I've used Org mode in Emacs for over a decade. Years of taking notes and planning my day gave me a few very specific wishes. I wanted to paste a screenshot right next to a bug report and start a Pomodoro from the very TODO I was about to work on. When writing documentation, I also wanted to see draw.io diagrams right in the text and double-click them to keep editing in draw.io.
 
 Then work required me to use Windows. Many Electron apps feel a little too much like websites to me, so I built Orga. I wanted a desktop editor that felt at home on Windows and let me keep organizing my work and personal life in `.org` files.
 
@@ -30,18 +30,6 @@ I had the first demo working in two or three weeks. I then spent more than six m
 
 ## Working in Orga
 
-### One bar that changes with the task
-
-I wanted something that worked a little like Apple's Touch Bar. While you write, the bottom row is a toolbar. Click a tomato and the same space turns into a MiniBuffer offering timer actions. Insert a link and it asks what you'd like to link to. Add a tag and you can type right there.
-
-Confirm or cancel and the toolbar returns. You can also press `Alt+X` to find commands here. With Vim enabled, the current mode stays visible at the bottom right. Here it reads `NORMAL`.
-
-| Writing · Editing tools | Pomodoro · Choose an action |
-| --- | --- |
-| ![Default editing toolbar](assets/toolbar-en.png) | ![Start or delete a timer](assets/timer-en.png) |
-| **Insert link · Choose a type** | **Add tag · Type a name** |
-| ![Choose a note, image, draw.io diagram or website](assets/link-en.png) | ![Enter a new tag where the toolbar was](assets/tags-en.png) |
-
 ### Set a time and place, then start a Pomodoro
 
 Type `/` to see available commands, then `sch` to find `/scheduled`. For a weekly tech talk, enter `/scheduled tomorrow 13:00 +1w` to schedule the first session for 1 pm tomorrow and repeat it weekly.
@@ -59,6 +47,18 @@ When you're ready to work, `/pomo 25` adds a 25-minute timer to that task. Start
 **draw.io**　Set the path to your local draw.io desktop app, then type `/drawio` to create or insert a diagram. The order export diagram below is a PNG with its source data embedded. When the pipeline changes, double-click it in Orga to reopen it in draw.io.
 
 ![Release plan with a draw.io diagram, checklist and Org table](assets/release-plan-en.png)
+
+### One bar that changes with the task
+
+I wanted something that worked a little like Apple's Touch Bar. While you write, the bottom row is a toolbar. Click a tomato and the same space turns into a MiniBuffer offering timer actions. Insert a link and it asks what you'd like to link to. Add a tag and you can type right there.
+
+Confirm or cancel and the toolbar returns. You can also press `Alt+X` to find commands here. With Vim enabled, the current mode stays visible at the bottom right. Here it reads `NORMAL`.
+
+| Writing · Editing tools | Pomodoro · Choose an action |
+| --- | --- |
+| ![Default editing toolbar](assets/toolbar-en.png) | ![Start or delete a timer](assets/timer-en.png) |
+| **Insert link · Choose a type** | **Add tag · Type a name** |
+| ![Choose a note, image, draw.io diagram or website](assets/link-en.png) | ![Enter a new tag where the toolbar was](assets/tags-en.png) |
 
 ---
 
