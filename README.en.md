@@ -7,13 +7,23 @@
 
 **[Download Orga 0.9.18 Beta for Windows (.exe)](https://github.com/heynoodles/orga-desktop/releases/download/v0.9.18/Orga-0.9.18.exe)** · [Release notes and SHA-256](https://github.com/heynoodles/orga-desktop/releases/tag/v0.9.18)
 
-## Why I built Orga
+![Pomodoros and slash command completion in a weekly review](assets/weekly-review-en.png)
 
-I've used Org mode in Emacs for over a decade. Years of taking notes and planning my day gave me a few very specific wishes. I wanted to paste a screenshot right next to a bug report and start a Pomodoro from the very TODO I was about to work on. When writing documentation, I also wanted to see draw.io diagrams right in the text and double-click them to keep editing in draw.io.
+## How Orga works
 
-Then work required me to use Windows. Many Electron apps feel a little too much like websites to me, so I built Orga. I wanted a desktop editor that felt at home on Windows and let me keep organizing my work and personal life in `.org` files.
+I built Orga in **Kotlin** with **Compose Multiplatform** for the desktop UI. It runs on the JVM.
 
-I had the first demo working in two or three weeks. I then spent more than six months refining the features and how they feel in everyday use. I'm sharing Orga now to give others who love Org mode as much as I do one more option.
+I wrote an editor specifically for Org files. It parses headings, lists, tables and inline markup so you can fold outlines, work with aligned tables and see images as you edit. Notes stay in local, plain-text `.org` files with standard `file:` links to images.
+
+### Performance · 0.9.18
+
+| Operation | Workload | Time |
+| --- | --- | ---: |
+| Edit a node’s body (engine P95) | 3,000 nodes | 4.25 ms |
+| Save the entire document | 3,000 nodes | 80 ms |
+| Build Agenda for the first time | 3,000 tasks across 100 files | 342 ms |
+
+Windows 11 · Ryzen 9 8945HX · 64 GB · Java 17. Median results across runs with synthetic notes, excluding UI rendering.
 
 ## The familiar Org workflow
 
@@ -38,8 +48,6 @@ Add `/place Building 2, Room 301` under the same heading. The room appears below
 
 When you're ready to work, `/pomo 25` adds a 25-minute timer to that task. Start it from the note or Agenda. For your weekly review, Focus Stats shows completed sessions by day and total time spent.
 
-![Pomodoros and slash command completion in a weekly review](assets/weekly-review-en.png)
-
 ### Paste screenshots and keep diagrams editable
 
 **Screenshots**　Press `Ctrl+V` to paste a screenshot and resize it in the note. Orga saves the image in the adjacent `assets/` folder and writes a standard `file:` link.
@@ -59,6 +67,14 @@ Confirm or cancel and the toolbar returns. You can also press `Alt+X` to find co
 | ![Default editing toolbar](assets/toolbar-en.png) | ![Start or delete a timer](assets/timer-en.png) |
 | **Insert link · Choose a type** | **Add tag · Type a name** |
 | ![Choose a note, image, draw.io diagram or website](assets/link-en.png) | ![Enter a new tag where the toolbar was](assets/tags-en.png) |
+
+## Why I built Orga
+
+I've used Org mode in Emacs for over a decade. Years of taking notes and planning my day gave me a few very specific wishes. I wanted to paste a screenshot right next to a bug report and start a Pomodoro from the very TODO I was about to work on. When writing documentation, I also wanted to see draw.io diagrams right in the text and double-click them to keep editing in draw.io.
+
+Then work required me to use Windows. Many Electron apps feel a little too much like websites to me, so I built Orga. I wanted a desktop editor that felt at home on Windows and let me keep organizing my work and personal life in `.org` files.
+
+I had the first demo working in two or three weeks. I then spent more than six months refining the features and how they feel in everyday use. I'm sharing Orga now to give others who love Org mode as much as I do one more option.
 
 ---
 
