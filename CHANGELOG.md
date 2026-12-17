@@ -2,9 +2,9 @@
 
 # 更新日志
 
-## 首个公开测试版 · 准备中
+## [0.9.18](https://github.com/heynoodles/orga-desktop/releases/tag/v0.9.18) · 首个公开测试版 · 2026-12-17
 
-计划首发 Windows 版。版本号、安装包和已知问题以实际发布记录为准。
+Windows 版现已开放下载。安装包未签名，详见[下载与校验说明](releases/README.md)。
 
 - 在本地 Org 文件中编辑大纲、标签、清单和表格。
 - 跨文件查看日程，从任务跳回原笔记，记录状态变化。
@@ -13,9 +13,9 @@
 
 ## English
 
-### First public beta · In preparation
+### [0.9.18](https://github.com/heynoodles/orga-desktop/releases/tag/v0.9.18) · First public beta · 2026-12-17
 
-The first target is Windows. Check the published release for the build number, installers and known issues.
+The Windows installer is unsigned. See [download and verification instructions](releases/README.md#english).
 
 - Edit outlines, tags, checklists and tables in local Org files.
 - Review tasks across files, jump back to their notes and record state changes.

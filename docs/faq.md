@@ -3,7 +3,7 @@
 # 常见问题
 
 ### 在哪里下载？需要付费吗？
-目前免费。Windows 安装包发布后会放在 [Releases](https://github.com/heynoodles/orga-desktop/releases)。看不到安装附件时，请等公开版本上线。
+目前免费。打开 [GitHub Releases](https://github.com/heynoodles/orga-desktop/releases)，在 **Assets** 下下载 Windows 安装包（`.exe`）。
 
 ### 需要安装 Emacs 或学习快捷键吗？
 不需要。可用工具栏设置任务和日期。在笔记中输入 `/` 可以搜索命令。可选 Vim 模式。
@@ -23,7 +23,7 @@
 ## English
 
 ### Where can I get Orga?
-Orga is currently free. Windows installers will appear under [Releases](https://github.com/heynoodles/orga-desktop/releases). If there is no installer, the public build is still pending.
+Orga is currently free. Download the Windows installer (`.exe`) under **Assets** on [GitHub Releases](https://github.com/heynoodles/orga-desktop/releases).
 
 ### Do I need Emacs or special key bindings?
 No. Use the toolbar for tasks and dates, or type `/` to search commands. Vim mode is optional.

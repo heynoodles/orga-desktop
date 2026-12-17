@@ -5,7 +5,7 @@
 
 **简体中文** · [English](README.en.md)　｜　[版本与下载](https://github.com/heynoodles/orga-desktop/releases) · [快速开始](docs/start.md) · [示例文件](examples/day.zh-CN.org) · [Org 兼容性](docs/compatibility.md) · [反馈](https://github.com/heynoodles/orga-desktop/issues/new/choose)
 
-首个 Windows 公开测试包正在准备中。
+**[下载 Orga 0.9.18 测试版（Windows EXE）](https://github.com/heynoodles/orga-desktop/releases/download/v0.9.18/Orga-0.9.18.exe)** · [发布说明与 SHA-256](https://github.com/heynoodles/orga-desktop/releases/tag/v0.9.18)
 
 ## 我为什么做 Orga
 

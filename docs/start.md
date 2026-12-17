@@ -6,7 +6,7 @@
 
 ## 1　选择一个空目录
 
-从 [Releases](https://github.com/heynoodles/orga-desktop/releases) 获取已发布的 Windows 安装包。若没有安装附件，首个公开测试包还未上线。GitHub 的源码压缩包不能安装 Orga。
+打开 [GitHub Releases](https://github.com/heynoodles/orga-desktop/releases)，在 **Assets** 下下载 Windows 安装包（`.exe`）。安装前请查看[签名与校验说明](../releases/README.md)。
 
 首次启动时，选择一个新的测试文件夹作为笔记本目录。之后可以在 **设置 → 通用 → 笔记本目录** 更换。已有 Org 文件的用户请先看[兼容性指南](compatibility.md)。
 

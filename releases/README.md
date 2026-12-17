@@ -2,14 +2,14 @@
 
 # Windows 版本与下载
 
-**[打开 GitHub Releases](https://github.com/heynoodles/orga-desktop/releases)**
+**[下载 Orga-0.9.18.exe](https://github.com/heynoodles/orga-desktop/releases/download/v0.9.18/Orga-0.9.18.exe)** · [发布说明与 SHA-256](https://github.com/heynoodles/orga-desktop/releases/tag/v0.9.18) · [所有版本](https://github.com/heynoodles/orga-desktop/releases)
 
-1. 展开目标版本的 **Assets**。阅读适用系统、已知问题和签名说明。预发布版本标有 **Pre-release**。
-2. 选择发布者提供的 Windows 安装包。若同一版提供 EXE 和 MSI，选择一种即可。GitHub 自动生成的 Source code 压缩包只含此仓库的材料。
-3. 如发布说明提供 SHA-256，在下载目录中运行以下 PowerShell 命令。将示例文件名替换为真实名称。若结果不同，请停止安装。
+1. 首个 Windows 公开测试版 0.9.18 的安装包未签名。
+2. 在 **Assets** 下选择 `Orga-0.9.18.exe`。GitHub 自动生成的 Source code 压缩包只含此仓库的材料。
+3. 在下载目录中打开 PowerShell，运行以下命令，将输出的 Hash 与发布说明中的 SHA-256 对照。如不一致，请停止安装。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\Orga-EXAMPLE.exe'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\Orga-0.9.18.exe'
 ```
 
 更新前备份笔记和附件。已安装版本可在 Orga 菜单的「关于」中查看。
@@ -18,10 +18,10 @@ Get-FileHash -Algorithm SHA256 -LiteralPath '.\Orga-EXAMPLE.exe'
 
 ## English
 
-**[Open GitHub Releases](https://github.com/heynoodles/orga-desktop/releases)**
+**[Download Orga-0.9.18.exe](https://github.com/heynoodles/orga-desktop/releases/download/v0.9.18/Orga-0.9.18.exe)** · [Release notes and SHA-256](https://github.com/heynoodles/orga-desktop/releases/tag/v0.9.18) · [All releases](https://github.com/heynoodles/orga-desktop/releases)
 
-Expand **Assets** and review system requirements, known issues and signing information. Choose one Windows installer if both EXE and MSI are available. GitHub's automatic source archives contain only this distribution repository.
+The Windows installer for the first public beta is unsigned. Choose `Orga-0.9.18.exe` under **Assets**. GitHub source archives contain only the materials in this repository.
 
-If the release lists a SHA-256 checksum, run the PowerShell command above from the download folder with the actual filename. Stop if the hashes differ. Back up notes and attachments before upgrading. Find the installed version under About.
+Run the PowerShell command above in your download folder. Compare the hash with the SHA-256 in the release notes. Stop if they differ. Back up notes and attachments before upgrading. Find the installed version under About.
 
 Orga is currently free to use. This public repository contains release materials and feedback forms. The application source is maintained separately. Share the release link. For component licenses, see [third-party notices](../THIRD_PARTY_NOTICES.md) and the files included with the installer.

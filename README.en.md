@@ -5,7 +5,7 @@
 
 [简体中文](README.md) · **English**　｜　[Releases](https://github.com/heynoodles/orga-desktop/releases) · [Quick start](docs/start.en.md) · [Sample file](examples/day.en.org) · [Org compatibility](docs/compatibility.en.md) · [Feedback](https://github.com/heynoodles/orga-desktop/issues/new/choose)
 
-The first public Windows installer is in preparation.
+**[Download Orga 0.9.18 Beta for Windows (.exe)](https://github.com/heynoodles/orga-desktop/releases/download/v0.9.18/Orga-0.9.18.exe)** · [Release notes and SHA-256](https://github.com/heynoodles/orga-desktop/releases/tag/v0.9.18)
 
 ## Why I built Orga
 

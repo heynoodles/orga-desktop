@@ -4,7 +4,7 @@
 
 ## 1　Choose a test folder
 
-Check [Releases](https://github.com/heynoodles/orga-desktop/releases) for the Windows installer. If there is no installer attached, the first public build is still pending. GitHub’s source archives cannot install Orga.
+Download the Windows installer (`.exe`) under **Assets** on [GitHub Releases](https://github.com/heynoodles/orga-desktop/releases). Check the [signing and verification notes](../releases/README.md#english) before running it.
 
 Choose an empty notebook folder on first launch. You can change it in **Settings → General**. If you already use Org, read the [compatibility guide](compatibility.en.md) before opening real files.
 
