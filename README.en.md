@@ -56,17 +56,15 @@ When you're ready to work, `/pomo 25` adds a 25-minute timer to that task. Start
 
 ![Release plan with a draw.io diagram, checklist and Org table](assets/release-plan-en.png)
 
+At the bottom right of the screenshot above, you can see the Pomodoro countdown, Vim mode (`NORMAL`) and file encoding.
+
 ### One bar that changes with the task
 
-I wanted something that worked a little like Apple's Touch Bar. While you write, the bottom row is a toolbar. Click a tomato and the same space turns into a MiniBuffer offering timer actions. Insert a link and it asks what you'd like to link to. Add a tag and you can type right there.
+I borrowed this idea from the Emacs minibuffer and Apple's Touch Bar. Type `/link` in a note and press Enter. The toolbar at the bottom turns into a link picker. Choose **Web page**, enter the URL and link text on that same line, and confirm. The link appears in your note and the toolbar returns.
 
-Confirm or cancel and the toolbar returns. You can also press `Alt+X` to find commands here. With Vim enabled, the current mode stays visible at the bottom right. Here it reads `NORMAL`.
+The same bar lets you add a tag, start or pause a Pomodoro, or search for commands with `Alt+X`.
 
-| Writing · Editing tools | Pomodoro · Choose an action |
-| --- | --- |
-| ![Default editing toolbar](assets/toolbar-en.png) | ![Start or delete a timer](assets/timer-en.png) |
-| **Insert link · Choose a type** | **Add tag · Type a name** |
-| ![Choose a note, image, draw.io diagram or website](assets/link-en.png) | ![Enter a new tag where the toolbar was](assets/tags-en.png) |
+![Insert a web link, add a tag, then start, pause and resume a Pomodoro in Orga](assets/minibuffer-en.gif)
 
 ## Why I built Orga
 
