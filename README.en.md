@@ -29,12 +29,17 @@ Windows 11 · Ryzen 9 8945HX · 64 GB · Java 17. Median results across runs wit
 
 | Feature | In Orga |
 | --- | --- |
-| Outlines | Local and global folding with `Tab` and `Shift+Tab`, heading levels, subtree moves and archiving, checkboxes and progress cookies |
+| Outlines and checklists | Local and global folding with `Tab` and `Shift+Tab`, heading levels, subtree moves and archiving, checkboxes and progress cookies |
+| Capture and refile | Capture to the Inbox with `Ctrl+Alt+I`. Move subtrees across files using a default target or choose one on the spot. |
 | Tasks | Six Norang states, `SCHEDULED`, `DEADLINE`, repeaters, `CLOSED` and `LOGBOOK` |
 | Agenda | See overdue, upcoming and waiting tasks across files. Change a state in place or jump to the source heading. |
-| Capture and refile | Capture to the Inbox with a global shortcut. Move subtrees across files using a default target or choose one on the spot. |
 | Tables | Columns align automatically, even with mixed Chinese and Latin text. `Tab` advances to the next cell and adds a row at the end. Optional row numbers and `/color` for matching values in a column. |
-| Editing and navigation | Full-text search, tags, templates, file and heading links, source highlighting, optional Vim mode, tabs, Zen mode, local history and PDF export |
+| Text formatting | Headings and body text support native Org markup, including `*bold*`, `/italic/`, `_underline_`, `+strikethrough+`, `~inline code~` and `=verbatim=`. |
+| Editing and search | Full-text search, tags, templates, links to notes and headings, code block highlighting, document outline and line numbers |
+| Interface and controls | Tabs, `Ctrl+X` key sequences, optional Vim mode, collapsible preview, Zen mode, themes, fonts and per-document line width |
+| Saving and sharing | Autosave, local history with preview and restore, PDF export, note import, and ZIP import and export with images |
+
+Under **Settings → Editing**, choose **Hide markers** to reveal markers only for the text being edited, or **Dim markers** to keep all markers visible in a lighter color.
 
 **Bringing existing Org files?** Orga uses a fixed workflow and does not read custom `#+TODO` sequences. [Check a round trip](docs/compatibility.en.md) on a copy first.
 
