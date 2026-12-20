@@ -1,13 +1,10 @@
-<p align="center"><img src="assets/orga.png" width="96" alt="Orga"></p>
-<h3 align="center">Orga</h3>
-<p align="center">A Friendly Org-mode Editor</p>
+![Orga — A Friendly Org-mode Editor](assets/orga-cover.png)
+
 <p align="center">Windows · Local .org files · Multi-file Agenda · No Emacs required · Currently free</p>
 
 [简体中文](README.md) · **English**　｜　[Releases](https://github.com/heynoodles/orga-desktop/releases) · [Quick start](docs/start.en.md) · [Sample file](examples/day.en.org) · [Org compatibility](docs/compatibility.en.md) · [Feedback](https://github.com/heynoodles/orga-desktop/issues/new/choose)
 
 **[Download Orga 0.9.18 Beta for Windows (.exe)](https://github.com/heynoodles/orga-desktop/releases/download/v0.9.18/Orga-0.9.18.exe)** · [Release notes and SHA-256](https://github.com/heynoodles/orga-desktop/releases/tag/v0.9.18)
-
-![Weekly review with Pomodoros and slash command suggestions across four themes](assets/weekly-review-en.gif)
 
 ## How Orga works
 
@@ -26,6 +23,8 @@ I wrote an editor specifically for Org files. It parses headings, lists, tables 
 Windows 11 · Ryzen 9 8945HX · 64 GB · Java 17. Median results across runs with synthetic notes, excluding UI rendering.
 
 ## The familiar Org workflow
+
+![Weekly review with Pomodoros and slash command suggestions across four themes](assets/weekly-review-en.gif)
 
 | Feature | In Orga |
 | --- | --- |

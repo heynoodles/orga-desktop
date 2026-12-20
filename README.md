@@ -1,13 +1,10 @@
-<p align="center"><img src="assets/orga.png" width="96" alt="Orga"></p>
-<h3 align="center">Orga</h3>
-<p align="center">A Friendly Org-mode Editor</p>
+![Orga — A Friendly Org-mode Editor](assets/orga-cover.png)
+
 <p align="center">Windows · 本地 .org 文件 · 跨文件 Agenda · 无需安装 Emacs · 目前免费</p>
 
 **简体中文** · [English](README.en.md)　｜　[版本与下载](https://github.com/heynoodles/orga-desktop/releases) · [快速开始](docs/start.md) · [示例文件](examples/day.zh-CN.org) · [Org 兼容性](docs/compatibility.md) · [反馈](https://github.com/heynoodles/orga-desktop/issues/new/choose)
 
 **[下载 Orga 0.9.18 测试版（Windows EXE）](https://github.com/heynoodles/orga-desktop/releases/download/v0.9.18/Orga-0.9.18.exe)** · [发布说明与 SHA-256](https://github.com/heynoodles/orga-desktop/releases/tag/v0.9.18)
-
-![四种主题下的本周回顾，展示番茄钟和斜杠命令补全](assets/weekly-review-zh.gif)
 
 ## 技术实现
 
@@ -26,6 +23,8 @@ Orga 用 **Kotlin** 编写，桌面界面基于 **Compose Multiplatform**，运�
 Windows 11 · Ryzen 9 8945HX · 64 GB · Java 17。模拟笔记实测，取多轮中位数，不含界面绘制。
 
 ## 熟悉的 Org 工作流
+
+![四种主题下的本周回顾，展示番茄钟和斜杠命令补全](assets/weekly-review-zh.gif)
 
 | 功能 | 支持内容 |
 | --- | --- |
