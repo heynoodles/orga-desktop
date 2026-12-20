@@ -1,6 +1,6 @@
-<p align="center"><img src="assets/orga.png" width="64" alt="Orga"></p>
-<h1 align="center">Orga</h1>
-<p align="center"><strong>A Friendly Org-mode Editor</strong></p>
+<p align="center"><img src="assets/orga.png" width="96" alt="Orga"></p>
+<h3 align="center">Orga</h3>
+<p align="center">A Friendly Org-mode Editor</p>
 <p align="center">Windows · 本地 .org 文件 · 跨文件 Agenda · 无需安装 Emacs · 目前免费</p>
 
 **简体中文** · [English](README.en.md)　｜　[版本与下载](https://github.com/heynoodles/orga-desktop/releases) · [快速开始](docs/start.md) · [示例文件](examples/day.zh-CN.org) · [Org 兼容性](docs/compatibility.md) · [反馈](https://github.com/heynoodles/orga-desktop/issues/new/choose)
