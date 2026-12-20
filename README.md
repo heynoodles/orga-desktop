@@ -1,6 +1,6 @@
 ![Orga — A Friendly Org-mode Editor](assets/orga-cover.png)
 
-<p align="center">Windows · 本地 .org 文件 · 跨文件 Agenda · 无需安装 Emacs · 目前免费</p>
+**目前免费，开箱即用，无需安装 Emacs。** 在 Windows 上写大纲笔记、管理任务，笔记以 `.org` 纯文本文件保存在本地。
 
 **简体中文** · [English](README.en.md)　｜　[版本与下载](https://github.com/heynoodles/orga-desktop/releases) · [快速开始](docs/start.md) · [示例文件](examples/day.zh-CN.org) · [Org 兼容性](docs/compatibility.md) · [反馈](https://github.com/heynoodles/orga-desktop/issues/new/choose)
 

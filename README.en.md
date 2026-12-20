@@ -1,6 +1,6 @@
 ![Orga — A Friendly Org-mode Editor](assets/orga-cover.png)
 
-<p align="center">Windows · Local .org files · Multi-file Agenda · No Emacs required · Currently free</p>
+**Currently free and ready to use. No Emacs installation required.** Take outline notes and manage tasks on Windows. Orga saves your notes locally as plain-text `.org` files.
 
 [简体中文](README.md) · **English**　｜　[Releases](https://github.com/heynoodles/orga-desktop/releases) · [Quick start](docs/start.en.md) · [Sample file](examples/day.en.org) · [Org compatibility](docs/compatibility.en.md) · [Feedback](https://github.com/heynoodles/orga-desktop/issues/new/choose)
 
