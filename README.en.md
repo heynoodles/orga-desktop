@@ -7,7 +7,7 @@
 
 **[Download Orga 0.9.18 Beta for Windows (.exe)](https://github.com/heynoodles/orga-desktop/releases/download/v0.9.18/Orga-0.9.18.exe)** · [Release notes and SHA-256](https://github.com/heynoodles/orga-desktop/releases/tag/v0.9.18)
 
-![Pomodoros and slash command completion in a weekly review](assets/weekly-review-en.png)
+![Weekly review with Pomodoros and slash command suggestions across four themes](assets/weekly-review-en.gif)
 
 ## How Orga works
 

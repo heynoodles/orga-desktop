@@ -7,7 +7,7 @@
 
 **[下载 Orga 0.9.18 测试版（Windows EXE）](https://github.com/heynoodles/orga-desktop/releases/download/v0.9.18/Orga-0.9.18.exe)** · [发布说明与 SHA-256](https://github.com/heynoodles/orga-desktop/releases/tag/v0.9.18)
 
-![本周回顾中的番茄钟和斜杠命令补全](assets/weekly-review-zh.png)
+![四种主题下的本周回顾，展示番茄钟和斜杠命令补全](assets/weekly-review-zh.gif)
 
 ## 技术实现
 
