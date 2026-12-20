@@ -1,4 +1,4 @@
-![Orga — A Friendly Org-mode Editor](assets/orga-cover.png)
+![Orga — A Friendly Org-mode Editor · 纯文本，心自安。 · Windows · 目前免费 · Kotlin · 本地优先](assets/orga-cover.png)
 
 **目前免费，开箱即用，无需安装 Emacs。** 在 Windows 上写大纲笔记、管理任务，笔记以 `.org` 纯文本文件保存在本地。
 
