@@ -2,9 +2,9 @@
 
 **Currently free and ready to use. No Emacs installation required.** Take outline notes and manage tasks on Windows. Orga saves your notes locally as plain-text `.org` files.
 
-[简体中文](README.md) · **English**　｜　[Releases](https://github.com/heynoodles/orga-desktop/releases) · [Quick start](docs/start.en.md) · [Sample file](examples/day.en.org) · [Org compatibility](docs/compatibility.en.md) · [Feedback](https://github.com/heynoodles/orga-desktop/issues/new/choose)
+[简体中文](README.md) · **English**　｜　[Quick start](docs/start.en.md) · [Sample file](examples/day.en.org) · [Org compatibility](docs/compatibility.en.md) · [Feedback](https://github.com/heynoodles/orga-desktop/issues/new/choose)
 
-**[Download Orga 0.9.18 Beta for Windows (.exe)](https://github.com/heynoodles/orga-desktop/releases/download/v0.9.18/Orga-0.9.18.exe)** · [Release notes and SHA-256](https://github.com/heynoodles/orga-desktop/releases/tag/v0.9.18)
+**[Download Orga for Windows](https://github.com/heynoodles/orga-desktop/releases)** — Choose the `.exe` installer under **Assets** in the latest release. The same page includes release notes and the SHA-256 checksum.
 
 ## How Orga works
 
