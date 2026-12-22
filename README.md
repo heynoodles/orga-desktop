@@ -1,83 +1,83 @@
-![Orga — A Friendly Org-mode Editor · Plain text. Peace of mind. · Windows · 目前免费 · 本地优先](assets/orga-cover-en.png)
+![Orga — A Friendly Org-mode Editor · Plain text. Peace of mind. · Windows · Free · Local-first](assets/orga-cover-en.png)
 
-**目前免费，开箱即用，无需安装 Emacs。** 在 Windows 上写大纲笔记、管理任务，笔记以 `.org` 纯文本文件保存在本地。
+**Currently free and ready to use. No Emacs installation required.** Take outline notes and manage tasks on Windows. Orga saves your notes locally as plain-text `.org` files.
 
-**简体中文** · [English](README.en.md)　｜　[快速开始](docs/start.md) · [示例文件](examples/day.zh-CN.org) · [Org 兼容性](docs/compatibility.md) · [反馈](https://github.com/heynoodles/orga-desktop/issues/new/choose)
+**English** · [简体中文](README.zh-CN.md)　｜　[Quick start](docs/start.en.md) · [Sample file](examples/day.en.org) · [Org compatibility](docs/compatibility.en.md) · [Feedback](https://github.com/heynoodles/orga-desktop/issues/new/choose)
 
-**[下载 Windows 版 Orga](https://github.com/heynoodles/orga-desktop/releases)**　在最新版本的 **Assets** 下选择 `.exe` 安装包。发布说明和 SHA-256 校验值也在同一页。
+**[Download Orga for Windows](https://github.com/heynoodles/orga-desktop/releases)** — Choose the `.exe` installer under **Assets** in the latest release. The same page includes release notes and the SHA-256 checksum.
 
-## 技术实现
+## How Orga works
 
-Orga 用 **Kotlin** 编写，桌面界面基于 **Compose Multiplatform**，运行在 JVM 上。
+I built Orga in **Kotlin** with **Compose Multiplatform** for the desktop UI. It runs on the JVM.
 
-我为 Org 文件写了专门的编辑器。它解析标题、列表、表格和行内标记，让你在编辑时就能折叠大纲、对齐表格、查看图片。笔记仍以纯文本保存在本地 `.org` 文件里，图片通过标准的 `file:` 链接引用。
+I wrote an editor specifically for Org files. It parses headings, lists, tables and inline markup so you can fold outlines, work with aligned tables and see images as you edit. Notes stay in local, plain-text `.org` files with standard `file:` links to images.
 
-### 性能实测 · 0.9.18
+### Performance · 0.9.18
 
-| 操作 | 测试规模 | 耗时 |
+| Operation | Workload | Time |
 | --- | --- | ---: |
-| 编辑节点正文（引擎 P95） | 3,000 个节点 | 4.25 ms |
-| 保存整个文档 | 3,000 个节点 | 80 ms |
-| Agenda 首次汇总 | 100 个文件，共 3,000 条任务 | 342 ms |
+| Edit a node’s body (engine P95) | 3,000 nodes | 4.25 ms |
+| Save the entire document | 3,000 nodes | 80 ms |
+| Build Agenda for the first time | 3,000 tasks across 100 files | 342 ms |
 
-Windows 11 · Ryzen 9 8945HX · 64 GB · Java 17。模拟笔记实测，取多轮中位数，不含界面绘制。
+Windows 11 · Ryzen 9 8945HX · 64 GB · Java 17. Median results across runs with synthetic notes, excluding UI rendering.
 
-## 熟悉的 Org 工作流
+## The familiar Org workflow
 
-![四种主题下的本周回顾，展示番茄钟和斜杠命令补全](assets/weekly-review-zh.gif)
+![Weekly review with Pomodoros and slash command suggestions across four themes](assets/weekly-review-en.gif)
 
-| 功能 | 支持内容 |
+| Feature | In Orga |
 | --- | --- |
-| 大纲与清单 | `Tab` / `Shift+Tab` 折叠与展开、层级调整、子树移动与归档、复选框、进度统计 |
-| Capture / Refile | `Ctrl+Alt+I` 全局捕获到 Inbox、跨文件移动子树，支持默认路径和手动选目标 |
-| 任务 | Norang 六状态、`SCHEDULED`、`DEADLINE`、重复任务、`CLOSED`、`LOGBOOK` |
-| Agenda | 跨文件汇总逾期、近期和等待中的任务，直接改状态或跳回原文 |
-| 表格 | 中英文混排自动对齐、`Tab` 换格与末格续行、首列自动编号。用 `/color` 让同一列的相同值显示同色 |
-| 文本增强 | 标题和正文均支持 Org 原生行内语法，包括 `*粗体*`、`/斜体/`、`_下划线_`、`+删除线+`、`~行内代码~` 和 `=等宽文本=` |
-| 编辑与查找 | 全文搜索、标签、模板、笔记与标题链接、代码块高亮、文档大纲、行号 |
-| 界面与操作 | 多标签页、`Ctrl+X` 组合键、Vim 模式、可折叠预览、禅模式、主题、字体和单篇文档行宽 |
-| 保存与分享 | 自动保存、本地历史预览与恢复、PDF 导出、笔记导入、带图片的 ZIP 分享包导入与导出 |
+| Outlines and checklists | Local and global folding with `Tab` and `Shift+Tab`, heading levels, subtree moves and archiving, checkboxes and progress cookies |
+| Capture and refile | Capture to the Inbox with `Ctrl+Alt+I`. Move subtrees across files using a default target or choose one on the spot. |
+| Tasks | Six Norang states, `SCHEDULED`, `DEADLINE`, repeaters, `CLOSED` and `LOGBOOK` |
+| Agenda | See overdue, upcoming and waiting tasks across files. Change a state in place or jump to the source heading. |
+| Tables | Columns align automatically, even with mixed Chinese and Latin text. `Tab` advances to the next cell and adds a row at the end. Optional row numbers and `/color` for matching values in a column. |
+| Text formatting | Headings and body text support native Org markup, including `*bold*`, `/italic/`, `_underline_`, `+strikethrough+`, `~inline code~` and `=verbatim=`. |
+| Editing and search | Full-text search, tags, templates, links to notes and headings, code block highlighting, document outline and line numbers |
+| Interface and controls | Tabs, `Ctrl+X` key sequences, optional Vim mode, collapsible preview, Zen mode, themes, fonts and per-document line width |
+| Saving and sharing | Autosave, local history with preview and restore, PDF export, note import, and ZIP import and export with images |
 
-在「设置 → 编辑」里可以选择语法标记的显示方式。「隐藏标记」仅显示正在编辑内容的标记，「始终暗淡」保留所有标记，用较淡的颜色显示。
+Under **Settings → Editing**, choose **Hide markers** to reveal markers only for the text being edited, or **Dim markers** to keep all markers visible in a lighter color.
 
-**已有 Org 文件？** Orga 使用固定任务状态，不读取文件内的 `#+TODO` 自定义序列。建议先用副本[核对保存差异](docs/compatibility.md)。
+**Bringing existing Org files?** Orga uses a fixed workflow and does not read custom `#+TODO` sequences. [Check a round trip](docs/compatibility.en.md) on a copy first.
 
-## Orga 的日常操作
+## Working in Orga
 
-### 安排时间、标记地点、启动番茄钟
+### Set a time and place, then start a Pomodoro
 
-写周计划时，输入 `/` 就能看到可用命令，接着输入 `sch` 就能找到 `/scheduled`。比如，在「每周技术分享」这条任务下输入 `/scheduled tomorrow 13:00 +1w`，首次分享就定在明天下午一点，之后每周重复。
+Type `/` to see available commands, then `sch` to find `/scheduled`. For a weekly tech talk, enter `/scheduled tomorrow 13:00 +1w` to schedule the first session for 1 pm tomorrow and repeat it weekly.
 
-再输入 `/place 2号楼301`，会议室就会显示在任务标题下方。出发前看一眼 Agenda，时间和地点都在，省得再翻会议记录。
+Add `/place Building 2, Room 301` under the same heading. The room appears below the task title and alongside the time in Agenda, so you can see where to go without digging through meeting notes.
 
-准备开始时，输入 `/pomo 25` 给这条任务加一个 25 分钟的番茄钟。在笔记或 Agenda 中都能启动。到了周末，在专注统计里就能看到每天完成的番茄数和累计投入时间。
+When you're ready to work, `/pomo 25` adds a 25-minute timer to that task. Start it from the note or Agenda. For your weekly review, Focus Stats shows completed sessions by day and total time spent.
 
-### 截图随手贴，流程图还能接着画
+### Paste screenshots and keep diagrams editable
 
-**截图**　按 `Ctrl+V` 把截图贴到正文，直接调整显示大小。Orga 把图片存到文档旁的 `assets/` 目录，写入标准的 `file:` 链接。
+**Screenshots**　Press `Ctrl+V` to paste a screenshot and resize it in the note. Orga saves the image in the adjacent `assets/` folder and writes a standard `file:` link.
 
-**draw.io**　配置好本机的 draw.io 桌面程序后，输入 `/drawio` 就能创建或插入图表。下面的订单导出流程图保存为 PNG，里面保留了图表源数据。以后流程有变，双击它就能回到 draw.io 继续画。
+**draw.io**　Set the path to your local draw.io desktop app, then type `/drawio` to create or insert a diagram. The order export diagram below is a PNG with its source data embedded. When the pipeline changes, double-click it in Orga to reopen it in draw.io.
 
-![项目交付计划中的 draw.io 流程图、检查清单和 Org 表格](assets/release-plan-zh.png)
+![Release plan with a draw.io diagram, checklist and Org table](assets/release-plan-en.png)
 
-上图右下角依次显示番茄倒计时、Vim 模式（`NORMAL`）和文件编码。
+At the bottom right of the screenshot above, you can see the Pomodoro countdown, Vim mode (`NORMAL`) and file encoding.
 
-### 统一交互 · 工具栏随操作切换
+### One bar that changes with the task
 
-这条交互栏的灵感来自 Emacs 的 Minibuffer 和苹果的 Touch Bar。平时写字，底部是工具栏。输入 `/link`，按回车，工具栏就变成了链接选择器。选「网页」，在同一行填网址和显示文字，确认后链接插入正文，工具栏也回来了。
+I borrowed this idea from the Emacs minibuffer and Apple's Touch Bar. Type `/link` in a note and press Enter. The toolbar at the bottom turns into a link picker. Choose **Web page**, enter the URL and link text on that same line, and confirm. The link appears in your note and the toolbar returns.
 
-添加标签、启动或暂停番茄钟，也都用这一行。按 `Alt+X` 可以在这里查找和执行命令。
+The same bar lets you add a tag, start or pause a Pomodoro, or search for commands with `Alt+X`.
 
-![在 Orga 中插入网页链接、添加标签，再启动、暂停和继续番茄计时](assets/minibuffer-zh.gif)
+![Insert a web link, add a tag, then start, pause and resume a Pomodoro in Orga](assets/minibuffer-en.gif)
 
-## 我为什么做 Orga
+## Why I built Orga
 
-我用 Emacs 的 Org-mode 已经十多年了。每天在里面记笔记、排任务，慢慢攒下了一些自己的需求。比如，记问题时想把截图直接贴在文字旁边，开始做一件事时想从那条 TODO 启动番茄钟。写文档时，我也希望能把 draw.io 图表嵌进正文，直接看到图，想改的时候双击就能回到 draw.io 继续编辑。
+I've used Org mode in Emacs for over a decade. Years of taking notes and planning my day gave me a few very specific wishes. I wanted to paste a screenshot right next to a bug report and start a Pomodoro from the very TODO I was about to work on. When writing documentation, I also wanted to see draw.io diagrams right in the text and double-click them to keep editing in draw.io.
 
-后来因为工作，我必须用 Windows。我又不太喜欢许多 Electron 应用那种像在浏览网页的感觉。于是我动手做了 Orga，想在 Windows 上有一个用着顺手的桌面编辑器，继续用熟悉的 `.org` 文件安排工作和生活。
+Then work required me to use Windows. Many Electron apps feel a little too much like websites to me, so I built Orga. I wanted a desktop editor that felt at home on Windows and let me keep organizing my work and personal life in `.org` files.
 
-最初的 Demo 只用了两三周就做出来了。之后，我又花了半年多的时间，反复打磨 Orga 的交互和功能。现在，我想把它分享出来，让和我一样喜欢 Org-mode 的朋友多一个选择。
+I had the first demo working in two or three weeks. I then spent more than six months refining the features and how they feel in everyday use. I'm sharing Orga now to give others who love Org mode as much as I do one more option.
 
 ---
 
-[常见问题](docs/faq.md) · [本地数据与隐私](docs/privacy.md) · [更新日志](CHANGELOG.md) · [使用与分发说明](releases/README.md) · [第三方声明](THIRD_PARTY_NOTICES.md)
+[FAQ](docs/faq.md#english) · [Privacy](docs/privacy.md#english) · [Changelog](CHANGELOG.md#english) · [Distribution](releases/README.md#english) · [Third-party notices](THIRD_PARTY_NOTICES.md)

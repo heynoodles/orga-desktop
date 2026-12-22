@@ -1,4 +1,4 @@
-[Home](../README.en.md) · [简体中文](compatibility.md)
+[Home](../README.md) · [简体中文](compatibility.md)
 
 # Sharing Org files with Emacs
 

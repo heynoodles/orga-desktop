@@ -1,4 +1,4 @@
-[首页](../README.md) · [English](compatibility.en.md)
+[首页](../README.zh-CN.md) · [English](compatibility.en.md)
 
 # 在 Orga 和 Emacs 之间使用 .org 文件
 

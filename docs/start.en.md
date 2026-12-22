@@ -1,4 +1,4 @@
-[Home](../README.en.md) · [简体中文](start.md)
+[Home](../README.md) · [简体中文](start.md)
 
 # Take one task from a note to Agenda
 

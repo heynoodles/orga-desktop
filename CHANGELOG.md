@@ -1,4 +1,4 @@
-[首页](README.md) · [English](#english) · [Releases](https://github.com/heynoodles/orga-desktop/releases)
+[首页](README.zh-CN.md) · [English](#english) · [Releases](https://github.com/heynoodles/orga-desktop/releases)
 
 # 更新日志
 

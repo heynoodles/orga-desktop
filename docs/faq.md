@@ -1,4 +1,4 @@
-[首页](../README.md) · [English](#english)
+[首页](../README.zh-CN.md) · [English](#english)
 
 # 常见问题
 
