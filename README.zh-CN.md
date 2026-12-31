@@ -1,4 +1,4 @@
-![Orga — A Friendly Org-mode Editor · Plain text. Peace of mind. · Windows · 目前免费 · 本地优先](assets/orga-cover-en.png?v=0.9.19)
+![Orga — A Friendly Org-mode Editor · Plain text. Peace of mind. · Windows · 目前免费 · 本地优先](assets/orga-cover-en-0.9.19.png)
 
 **目前免费，开箱即用，无需安装 Emacs。** 在 Windows 上写大纲笔记、管理任务，笔记以 `.org` 纯文本文件保存在本地。
 
