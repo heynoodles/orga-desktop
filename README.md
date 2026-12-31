@@ -1,4 +1,4 @@
-![Orga — A Friendly Org-mode Editor · Plain text. Peace of mind. · Windows · Free · Local-first](assets/orga-cover-en.png)
+![Orga — A Friendly Org-mode Editor · Plain text. Peace of mind. · Windows · Free · Local-first](assets/orga-cover-en.png?v=0.9.19)
 
 **Currently free and ready to use. No Emacs installation required.** Take outline notes and manage tasks on Windows. Orga saves your notes locally as plain-text `.org` files.
 
